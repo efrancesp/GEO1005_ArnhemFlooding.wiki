@@ -1,8 +1,13 @@
-This is the home page for your SDSS project.
+#__FloodSafe__
 
-Include:
-* Project title
-* Authors names
-* Scenario
-* Implementation platform
+_Scenario:_
+Heavy rains follow a storm that has just broken out in your city. Reports of flooding are circulating. __FloodSafe__ is a crowdsource platform map that quickly and easily helps you determine your situation. You will have all the information you need to make evacuation decisions based on changing water levels, current weather, road conditions, user-input data, facility locations, and predictive technology.
+
+_Authors:_  
+Fanny BOT - 1502387  
+Christine von DELFT - 4508424  
+Elizabeth PRENTICE - 4417941  
+
+_Implementation platform:_
+QGIS plugin
 
