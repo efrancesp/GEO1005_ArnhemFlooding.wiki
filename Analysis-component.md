@@ -5,20 +5,20 @@ Describe in specific terms the analysis component of the SDSS:
 * analysis workflow from input to output
 
   * Input data (city: Arnhem): 
-*   height-map as shape-file
-*   landuse-map as shape-file
-*   neighbourhood-map as shape-file
-*   streets as shape-file
-*   POIs as csv-file
-*   water height as an input number given by user
+    * height-map as shape-file
+    * landuse-map as shape-file
+    * neighbourhood-map as shape-file
+    * streets as shape-file
+    * POIs as csv-file
+    * water height as an input number given by user
 
   sketch figure
 
   Output: 
-  a layer that shows flooded areas
-  a routing graph based on the existing street-layer
-  warning messages how to behave to the given water height
-  forecast with expected rain fall, timestamp visualisation of rain-clouds movement over the area
+  * a layer that shows flooded areas
+  * a routing graph based on the existing street-layer
+  * warning messages how to behave to the given water height
+  * forecast with expected rain fall, timestamp visualisation of rain-clouds movement over the area
 
 
 * spatial analysis algorithms used: Intersection and Union
