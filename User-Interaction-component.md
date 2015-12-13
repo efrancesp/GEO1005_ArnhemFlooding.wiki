@@ -2,10 +2,10 @@ Describe all the features related to user interface and user workflow.
 It should include:
 * Description of one Use Case for the selected scenario
 
-  Case: a city is flooded or is forecast to be flooded
-  a User wants to know, how city areas are affected by a special chosen water height?
-  which POIs are still reachable?
-  fastest escape to one of the cardinal directions?
+  *  Case: a city is flooded or is forecast to be flooded
+  *  a User wants to know, how city areas are affected by a special chosen water height?
+  *  which POIs are still reachable?
+  *  fastest escape to one of the cardinal directions?
 
 * Diagram of the user experience workflow
 
