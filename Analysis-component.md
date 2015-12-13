@@ -21,8 +21,7 @@ Describe in specific terms the analysis component of the SDSS:
   forecast with expected rain fall, timestamp visualisation of rain-clouds movement over the area
 
 
-* spatial analysis algorithms used
-   Intersection and Union
+* spatial analysis algorithms used: Intersection and Union
 
 * functions created for data analysis
 * other packages and functions used for data analysis (if any)
