@@ -4,13 +4,13 @@ Describe in specific terms the analysis component of the SDSS:
 
 * analysis workflow from input to output
 
-  Input data (city: Arnhem): 
-  height-map as shape-file
-  landuse-map as shape-file
-  neighbourhood-map as shape-file
-  streets as shape-file
-  POIs as csv-file
-  water height as an input number given by user
+  * Input data (city: Arnhem): 
+*   height-map as shape-file
+*   landuse-map as shape-file
+*   neighbourhood-map as shape-file
+*   streets as shape-file
+*   POIs as csv-file
+*   water height as an input number given by user
 
   sketch figure
 
