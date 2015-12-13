@@ -10,6 +10,6 @@ It should include:
 * Diagram of the user experience workflow
 
 * Explanation of the GUI concept, using sketches and diagrams
-![UI](https://www.dropbox.com/sh/ac8eraddnofw2hr/AADtN8nXH-8SN6YpUx1iVkPIa?dl=0)
+![UI](https://www.dropbox.com/sh/ac8eraddnofw2hr/AADtN8nXH-8SN6YpUx1iVkPIa?dl=0/user_interface.png)
 
 * Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
