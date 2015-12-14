@@ -11,5 +11,7 @@ Fanny BOT - 1502387
 Christine von DELFT - 4508424  
 Elizabeth PRENTICE - 4417941  
 
+![BaseMap Impression](https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/basemap%20image.JPG)
+
 _Implementation platform:_
 QGIS plugin
