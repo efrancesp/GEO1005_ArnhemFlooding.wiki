@@ -1,4 +1,3 @@
-#__FloodSafe__
 ![](https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/InterfaceExperiment_wlogo/icons/title.png)
 
 _Scenario:_
