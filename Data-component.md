@@ -7,3 +7,4 @@ Describe in specific terms the data component of the SDSS:
 * output format
 * functions created for data handling
 * other packages and functions used for data handling (if any)
+
