@@ -1,6 +1,22 @@
-If storms and heavy rain hit a city such as Arnhem, flooding can quickly escalate emanating from the River Nederijn running through the center of the city it is important to sum up and analyze all available information, which is needful for this kind of disaster. A suitable tool is a Spatial Decision Support Systems (SDSS) that combines data about the city infrastructure, the weather conditions, the forecast and flood information. With this system the municipality and the civil protection should be able to plan and execute disaster management. 
+Describe the objective of the SDSS with reference to the chosen scenario. List, describe and illustrate its main features, covering the different components of a SDSS:
 * User Interaction
 * Data
 * Analysis
 * Visualisation
 * Reporting
+
+***
+
+# Scenario: Flooding in Arnhem #
+
+If storms and heavy rain hit a city such as Arnhem, flooding can quickly escalate emanating from the Nederijn River running through the center of the city.  It is important to analyze all available information in order to direct people to safety in such a disaster. A suitable tool for disaster management is a Spatial Decision Support Systems (SDSS), which combines data about the city infrastructure, weather conditions, flooding forecast and evacuation routes. With this system, individuals can independently determine the situation of the homes and family members to quickly take action toward safety.
+
+### User Interaction ###
+
+### Data ###
+
+### Analysis ###
+
+### Visualization ###
+
+### Reporting ###
