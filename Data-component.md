@@ -33,7 +33,7 @@ The basemap is a QGIS project composed of the following layers:
 According to user input the following layers will be added to the basemap:
 * obstacles - POLYGON Shapefile
 * temporary network - POLYLINE Shapefile
-* escape route - route from user defined origin to destination while avoiding obstacles - POLYLINE Shapefile
+* escape route - POLYLINE Shapefile
 
 Also, a PNG image can be created from the visible canvas.
 
