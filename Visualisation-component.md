@@ -5,3 +5,15 @@ Describe in specific terms the visualisation component of the SDSS:
 * design characteristics of individual elements
 * functions created for data visualisation
 * other packages and functions used for data visualisation (if any)
+
+***
+
+# Scenario: Flooding in Arnhem #
+
+### Visualization elements (maps and/or charts) ###
+
+### Design characteristics of individual elements ###
+
+### Functions created for data visualization ###
+
+### Other packages and functions used for data visualization (if any) ###
