@@ -15,28 +15,28 @@ If storms and heavy rain hit a city such as Arnhem, flooding can quickly escalat
 
 The target user of our SDSS is an inhabitant of Arnhem, Jan, for example. When Jan's city begins to flood, he becomes concerned about his family, friends, home, and health.  Since Jan is working at the time the flooding starts, he wants to know if the water has reached his doorstep and if he can get home safely. If he is lucky and the flooding has not yet reached his home, he wants to know how much time he has to locate family members and friends and to prepare the house.  Additionally, he may need to know the fastest and safest evacuation routes if the rain is projected to continue.  Luckily, Jan's office is out the severe danger zone, but if it wasn't, he would want to know where the nearest emergency crew, hospital, or police station is located. 
 
-A SDSS should be able to spatially inform Jan about areas of flooding within the city, the impact on roads and infrastructure, and the forecast for flood intensity. This helps him decide what actions are necessary for his safety and that of his family and friends.  
+An SDSS should be able to visually inform Jan about areas of flooding within the city, the impact on roads and infrastructure, and the forecast for flood intensity. This helps him decide what actions are necessary for his safety and that of his family and friends.  
 
 ### Data ###
 
 The SDSS model contains many combined sources of data to give Jan the information he needs. The following data layers are used:
 
 * Height: local elevation data of Arnhem
-* Homes: locations used as start points for evacuation
-* Roads: location and classification based on flooding level
-* Escape Points: location, direction, distance, and time used as destination point for evacuation
+* Houses: locations used as start points for evacuation
 * POIs: location, name, and category of emergency needs such as hospitals and police stations
-* Projected Water Height: chosen water height specified by the user based on location to visualize future condition
+* Escape Points: location, direction, distance, and time used as destination point for evacuation
+* Roads: network of traffic routes attainable as escape routes
 * Weather: Real-time radar image of rain fall in the area (Buienradar) also used for prediction
+* Projected Water Height: chosen water height specified by the user based on location to visualize future condition
 
 ### Analysis ###
 
-Analyzing Jan's condition is compilation of the data layers, above.  The main calculations are as follows:
+Analyzing Jan's condition is a compilation of the data layers named above.  The main calculations are as follows:
 
 * Conversion of DEM raster height map to vector
-* Union homes and heights = basemap
-* Combine waterheight and basemap = map with flooded layer (classified in water heights)
-* Streets and map with flooded layer (using obstruction for routing in OpenStreetMap)
+* Union houses and heights = basemap (?)
+* Combine waterheight and height areas = map with flooded layer, classified according to relative water height
+* Roads and height area's of which relative water height crosses accessibility threshold = escape route avoiding obstacles
 
 ### Visualization ###
 
