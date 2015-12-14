@@ -3,6 +3,15 @@ Describe the rationale behind the choice of analysis methods for the given scena
 Describe in specific terms the analysis component of the SDSS:
 
 * analysis workflow from input to output
+* spatial analysis algorithms used
+* functions created for data analysis
+* other packages and functions used for data analysis (if any)
+
+***
+
+# Scenario: Flooding in Arnhem #
+
+### Analysis workflow from input to output ###
 
   * Input data (city: Arnhem): 
     * height-map as shape-file
@@ -21,8 +30,9 @@ Describe in specific terms the analysis component of the SDSS:
     * forecast with expected rain fall, timestamp visualisation of rain-clouds movement over the area
 
 
-* spatial analysis algorithms used: 
+### Spatial analysis algorithms used ###
   * Intersection and Union
 
-* functions created for data analysis
-* other packages and functions used for data analysis (if any)
+### Functions created for data analysis ###
+
+### Other packages and functions used for data analysis (if any) ###
