@@ -31,7 +31,7 @@ Describe in specific terms the analysis component of the SDSS:
 
 
 ### Spatial analysis algorithms used ###
-  * Intersection and Union
+  * Classification, Intersection and Union
 
 ### Functions created for data analysis ###
 
