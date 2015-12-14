@@ -4,7 +4,7 @@ _Scenario:_
 Heavy rains follow a storm that has just broken out in your city. Reports of flooding are circulating. __FloodEscape__ is a crowdsource platform application that quickly and easily helps you determine your situation. You will have all the information you need to make evacuation decisions based on changing water levels, current weather, road conditions, user-input data, facility locations, and predictive technology.
 
 ![BaseMap Impression](https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/basemap%20image.JPG)
-BaseMap Impression
+_BaseMap Impression_
 
 _Authors:_  
 Fanny BOT - 1502387  
