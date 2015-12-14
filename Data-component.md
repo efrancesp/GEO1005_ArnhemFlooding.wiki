@@ -15,6 +15,7 @@ Describe in specific terms the data component of the SDSS:
 When a city is threatened with floods, a risk assessment should be comprised per area according to relative water height. This means that for every part of the city, a classification should be given according to the danger the current water levels make up. Since observed water height is only a relative value, this has to be calculated for every area according to the actual height and the current water levels. Next, escape routes can be calculated, taking into account flooded area's as obstructions.
 
 ### Type of data used ###
+Since the application should be freely accessible to each and any user, all data should be open source. 
 
 ### Input format ###
 The basemap is a QGIS project composed of the following layers:
@@ -25,7 +26,7 @@ The basemap is a QGIS project composed of the following layers:
 * POI's - CSV containing four different type classes
 
 ### Data (structure) requirements ###
-![](file:///C:/Users/Fanny/New%20folder/Dropbox/SDSS%20Flood/BaseMapClasses.class.violet.html)
+![](https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/BaseMapClasses.class.violet.html)
 
 
 ### Output format ###
