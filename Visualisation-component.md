@@ -17,3 +17,5 @@ Describe in specific terms the visualisation component of the SDSS:
 ### Functions created for data visualization ###
 
 ### Other packages and functions used for data visualization (if any) ###
+
+![](http://api.buienradar.nl/Image/image.ashx?k=1&l=1&uid=634245888666366337)
