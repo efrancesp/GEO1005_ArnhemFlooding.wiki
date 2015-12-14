@@ -21,5 +21,5 @@ Describe all the features related to user interface and user workflow. It should
 ### Diagram of the user experience workflow ###
 
 ### Explanation of the GUI concept, using sketches and diagrams ###
-
+![User Interface](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/UI%20sketch.JPG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
