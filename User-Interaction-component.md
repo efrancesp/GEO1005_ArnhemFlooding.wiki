@@ -11,10 +11,10 @@ Describe all the features related to user interface and user workflow. It should
 
 ### Description of one Use Case for the selected scenario ###
 
-  *  Case: a city is flooded or is forecast to be flooded
-  *  a User wants to know, how city areas are affected by a special chosen water height? 
+  *  Case: the city Arnhem is flooded or is forecast to become flooded
+  *  a User wants to know, how city areas of Arnhem are affected by his own chosen water height regarding to the actual water height or to an forecast water height? 
   *  which POIs are still reachable?
-  *  fastest escape to one of the cardinal directions?
+  *  fastest escape to one of the cardinal directions from a POI?
   *  how to behave depending on water height
   *  how does the forecast look like?
 
