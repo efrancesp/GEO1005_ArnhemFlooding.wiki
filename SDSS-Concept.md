@@ -31,6 +31,13 @@ The SDSS model contains many combined sources of data to give Jan the informatio
 
 ### Analysis ###
 
+Analyzing Jan's condition is compilation of the data layers, above.  The main calculations are as follows:
+
+* Conversion of DEM raster height map to vector
+* Union homes and heights = basemap
+* Combine waterheight and basemap = map with flooded layer (classified in water heights)
+* Streets and map with flooded layer (using obstruction for routing in OpenStreetMap)
+
 ### Visualization ###
 
 ### Reporting ###
