@@ -15,8 +15,16 @@ Describe in specific terms the data component of the SDSS:
 ### Type of data used ###
 
 ### Input format ###
+The basemap is a QGIS project composed of the following layers:
+* background - PDOK - WMTS Raster
+* roads - OpenStreetMap - POLYLINE Shapefile
+* houses - OpenStreetMap - POLYGON Shapefile
+* escape points - CSV
+* POI's - CSV containing four different type classes
 
 ### Data (structure) requirements ###
+-> link to UML
+
 
 ### Output format ###
 
