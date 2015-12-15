@@ -45,3 +45,4 @@ The SDSS interface is an interactive map that visually presents flooding classif
 
 ### Reporting ###
 
+The output of the SDSS is information about the state of the user's location or the location they choose.  This includes any predictions they may have made along with current safe routes they can use to efficiently get to the places they need to reach at such a critical time.  This map can be internally save and printed to local machine for use on-the-go.  The SDSS is updated in real-time as the disaster progresses, always providing up-to-date hazards and warnings.
