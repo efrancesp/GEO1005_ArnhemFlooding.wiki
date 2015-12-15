@@ -33,13 +33,15 @@ The SDSS model contains many combined sources of data to give Jan the informatio
 
 Analyzing Jan's condition is a compilation of the data layers named above.  The main calculations are as follows:
 
-* Conversion of DEM raster height map to vector
-* Union of houses and heights = basemap
-* Combine waterheight and height areas = map with flooded layer, classified according to relative water height
-* Roads and height area's of which relative water height crosses accessibility threshold = escape route avoiding obstacles
+* Vector DEM polygons: Conversion of raster height map to vector for city of Arnhem
+* Water height + DEM: take input water height or use default to determine water height of each polygon
+* Classification: determine safety level of each polygon based on water height
+* Safety map color-coding: union of houses and roads with classified DEM polygons (red = danger, etc.)
+* Routing: safe roads to link starting house to evacuation city or POI vie escape route (avoiding flooded roads)
 
 ### Visualization ###
 
-
+The SDSS interface is an interactive map that visually presents flooding classified with the Dutch standards of safety.  Users like Jan can zoom into their location or other locations of interest, such as a family member's home, to determine how critical the flooding is.  Included in the map are locations of emergency resources such as police stations and hospitals.  The user can select these points of interest, other locations, or evacuation directions to get the shortest and safest route printed to the map.  Additionally, the user can view current radar weather forecasts from Buienradar to predict the amount of rainfall they can expect to see in the next few hours.  They can then input this predicted water level and the map will display the flooding results for that prediction.  In this way, the user can make the best possible decision of action.
 
 ### Reporting ###
+
