@@ -9,7 +9,8 @@ historical city centre but many other areas are in danger.
 The weather forecast is for more rain.
 
 ### Stakeholders ###
-* Municipality, Civil protection
+* Municipality
+* Civil protection
 
 ### Decision ###
 * Which areas are flooded and which are potential danger?
@@ -18,12 +19,12 @@ The weather forecast is for more rain.
 * Is there a need for evacuation?
 * Are there assets (power stations, factories, libraries, etc.) under threat?
 
-### Information available ###
+### Information Available ###
 * Map of the area (buildings, roads)
 * Weather condition (weather forecast, direction of wind, humidity)
 * People in the area
 
-### Knowledge required ###
+### Knowledge Required ###
 * Common operational picture
 * Inundated areas; depth
 * Vulnerable objects in the area
