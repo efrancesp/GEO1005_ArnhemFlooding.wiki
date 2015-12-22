@@ -28,7 +28,7 @@ But he has also personal questions, which may differ depending on the User's sit
 ### Explanation of the GUI concept, using sketches and diagrams ###
 [1] 
 
-The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
+1. The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
 
 [2] 
 
