@@ -35,5 +35,7 @@ But he has also personal questions, which may differ depending on the User's sit
 [4] This Section shows the weather forecast with a map including cloud movements, a water height diagram based on the rainfall, the option to insert a chosen water height for visualization results and information output about how to behave after inserting the Users location and a chosen water height.
 
 ![User Interface](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/UI%20sketch.JPG)
+
+![GUI_with_numbers](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/GUI_with_numbers.PNG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
 
