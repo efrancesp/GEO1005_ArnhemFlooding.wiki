@@ -36,6 +36,6 @@ But he has also personal questions, which may differ depending on the User's sit
 
 ![User Interface](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/UI%20sketch.JPG)
 
-![GUI_with_numbers](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/GUI_with_numbers.PNG)
+![User Interface](https://github.com/efrancesp/GEO1005_ArnhemFlooding/commit/b7ac6d3b0bff1a8cf674c91dca122fbbd54f69e6/GUI_with_numbers.PNG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
 
