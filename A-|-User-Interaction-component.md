@@ -26,9 +26,13 @@ But he has also personal questions, which may differ depending on the User's sit
 ### Diagram of the user experience workflow ###
 
 ### Explanation of the GUI concept, using sketches and diagrams ###
-[1]The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
+[1] The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
 
 [2] The legend is helpful to classify the versatile POIs and supports a friendly User Interface.
+
+[3] Section 3 shows the Plugin-Header with the self-designed logo and a short Plugin-Description. Underneath some User Function are listed like selecting the 	cardinal direction for the escape-routing. 
+
+[4] 
 
 ![User Interface](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/UI%20sketch.JPG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
