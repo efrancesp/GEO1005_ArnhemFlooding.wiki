@@ -26,21 +26,13 @@ But he has also personal questions, which may differ depending on the User's sit
 ### Diagram of the user experience workflow ###
 
 ### Explanation of the GUI concept, using sketches and diagrams ###
-[1] 
+[1] ___The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
 
-The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
+[2] The legend is helpful to classify the versatile POIs and supports a friendly User Interface.
 
-[2] 
+[3] Section 3 shows the Plugin-Header with the self-designed logo and a short Plugin-Description. Underneath some User Function are listed like selecting the 	cardinal direction for the escape-routing. 
 
-The legend is helpful to classify the versatile POIs and supports a friendly User Interface.
-
-[3] 
-
-Section 3 shows the Plugin-Header with the self-designed logo and a short Plugin-Description. Underneath some User Function are listed like selecting the 	cardinal direction for the escape-routing. 
-
-[4] 
-
-This Section shows the weather forecast with a map including cloud movements, a water height diagram based on the rainfall, the option to insert a chosen water height for visualization results and information output about how to behave after inserting the Users location and a chosen water height.
+[4] This Section shows the weather forecast with a map including cloud movements, a water height diagram based on the rainfall, the option to insert a chosen water height for visualization results and information output about how to behave after inserting the Users location and a chosen water height.
 
 
 ![Graphical User Interface]
