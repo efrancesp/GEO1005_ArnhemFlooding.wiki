@@ -11,8 +11,11 @@ Describe all the features related to user interface and user workflow. It should
 
 ### Description of one Use Case for the selected scenario ###
 
+The selected scenario is located in the city _Arnhem_ belonging to the province _Gelderland_ close to the _Nederrijn_ with round about 736.100 inhabitants. The Situation is a partially flooded city with weather forecast to lasting rain and storm. Now our Plugin-User is interested in general informations like:
+  *  
+
   *  Case: the city Arnhem is flooded or is forecast to become flooded
-  *  a User wants to know, how city areas of Arnhem are affected by his own chosen water height regarding to the actual water height or to an forecast water height? 
+  *  the User wants to know, how city areas of Arnhem are affected by his own chosen water height regarding to the actual water height or to an forecast water height? 
   *  which POIs are still reachable?
   *  fastest escape to one of the cardinal directions from a POI?
   *  how to behave depending on water height
