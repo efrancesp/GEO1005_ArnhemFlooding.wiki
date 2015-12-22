@@ -21,11 +21,12 @@ So our Plugin-User is interested in general information like:
 But he has also personal questions, which may differ depending on the User's situation, like:
   *  which water height is getting my home into danger
   *  which personal POIs are still reachable? 
-  *  which is the fastest escape to one of the cardinal directions from a POI?
+  *  which is my fastest escape to one of the cardinal directions from my POI?
 
 ### Diagram of the user experience workflow ###
 
 ### Explanation of the GUI concept, using sketches and diagrams ###
-
-### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
+[1]The biggest part of the General User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
+[2] The legend is helpful to classify the versatile POIs and supports a friendly User Interface.
 ![User Interface](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/c851344407b07b279c9f51389c531801bed4e10e/UI%20sketch.JPG)
+### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
