@@ -39,5 +39,13 @@ But he has also personal questions, which may differ depending on the User's sit
 (https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/b7ac6d3b0bff1a8cf674c91dca122fbbd54f69e6/GUI_with_numbers.PNG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
 
+[1] Heading, Logo and PlugIn and Scenario Description
+
+[2] Functions to get own location, to select an origin and to chose a given cardinal direction city. Finally a new street network, that is still intact, is calculated.
+
+[3] A function to add own POIs by choosing a file path.
+
+[4] Extra function which was not mentioned in the first sketches: a function to save the visualization (depending on the User need).
+
 ![Graphical User Interface QGIS]
 (https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/gui_2.PNG?raw=true)
