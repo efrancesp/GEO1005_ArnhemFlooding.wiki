@@ -45,7 +45,7 @@ But he has also personal questions, which may differ depending on the User's sit
 
 [3] A function to add own POIs by choosing a file path.
 
-[4] Extra function which was not mentioned in the first sketches: a function to save the visualization (depending on the User need).
+[4] Extra function which was not mentioned in the first sketches: a function to save the visualization (depending on the Users need).
 
 ![Graphical User Interface QGIS]
 (https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/gui_2.PNG?raw=true)
