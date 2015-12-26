@@ -18,7 +18,7 @@ The Input data for the scenario-city Arnhem is a Q-GIS-project including the fol
   * a landuse-map as a shape-file with polygons
   * a neighbourhood-map as a shape-file with polygons
   * streets as shape-file with lines
-  * POIs (classified in Police Station, Fire Station, Hospital, Doctor and Other )as a shapefile
+  * POIs (classified in Police Station, Fire Station, Hospital, Doctor and Other) as a shapefile
   * escape Points (a city in each cardinal direction): Apeldoorn, Ede, Doetinchem, Nijmegen
 
 ![QGIS-Project Input]
