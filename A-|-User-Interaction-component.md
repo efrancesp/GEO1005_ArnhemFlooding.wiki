@@ -39,3 +39,5 @@ But he has also personal questions, which may differ depending on the User's sit
 (https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/b7ac6d3b0bff1a8cf674c91dca122fbbd54f69e6/GUI_with_numbers.PNG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
 
+![Graphical User Interface QGIS]
+(https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/gui_2.PNG?raw=true)
