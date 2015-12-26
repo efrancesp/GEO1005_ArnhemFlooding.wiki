@@ -24,7 +24,7 @@ The Input data for the scenario-city Arnhem is a Q-GIS-project including the fol
 The following points represent also Input data, but this Input is chosen and set by the User
   * water height as an input number given by user
   * Origin of the User
-  * chosen Destination (Apeldoorn, Ede, Doetinchem or Nijmegen), where the User want to go
+  * chosen Destination (Apeldoorn, Ede, Doetinchem or Nijmegen), where the User wants to go
   * own POIs, for example the location of the workplace
  
  sketch figure
