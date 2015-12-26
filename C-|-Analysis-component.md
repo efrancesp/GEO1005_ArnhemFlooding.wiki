@@ -20,7 +20,7 @@ The Input data for the scenario-city Arnhem is a Q-GIS-project including the fol
   * streets as shape-file with lines
   * POIs (classified in Police Station, Fire Station, Hospital, Doctor and Other )as a shapefile
   * escape Points (a city in each cardinal direction): Apeldoorn, Ede, Doetinchem, Nijmegen
-
+https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/8481040a1e994d07aa836a18b3f56dabeaf152bf/input1.PNG
 The following points represent also Input data, but this Input is chosen and set by the User
   * water height as an input number given by user
   * Origin of the User
