@@ -13,19 +13,20 @@ Describe in specific terms the analysis component of the SDSS:
 
 ### Analysis workflow from input to output ###
 
-  * Input data (city: Arnhem): a Q-GIS-project including the following files 
-    * height-map as shape-file
-    * landuse-map as shape-file
-    * neighbourhood-map as shape-file
-    * streets as shape-file
-    * POIs as csv-file
+ The Input data for the city Arnhem is a Q-GIS-project including the following files
+  * height-map as shape-file
+  * landuse-map as shape-file
+  * neighbourhood-map as shape-file
+  * streets as shape-file
+  * POIs as csv-file
 
-  * extra Input data chosen and set by the User
-    * water height as an input number given by user
-    * Origin 
-    * Destination (Apeldoorn, Ede, Doetinchem, Nijmegen)
-    * own POIs
-  sketch figure
+ extra Input data chosen and set by the User
+  * water height as an input number given by user
+  * Origin 
+  * Destination (Apeldoorn, Ede, Doetinchem, Nijmegen)
+  * own POIs
+ 
+ sketch figure
 
   * Output: 
     * a layer that shows flooded areas
