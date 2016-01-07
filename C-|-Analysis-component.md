@@ -42,10 +42,13 @@ The following components of the PlugIn-Output are provided after analysis proced
 
 ### Spatial analysis algorithms used ###
 
-  * union land use, neighboorhoods and heights = basemap
-  * combine chosen waterheight and the basemap = map with flooded layer (classified in water heights)
+  * combine chosen waterheight and the height map = map with flooded layer (classified in water heights)
   * get the intersection parts of the street network and the map with flooded layer (using obstruction for routing in OpenStreetMap)
 
 ### Functions created for data analysis ###
+
+  * createWaterLevelDiagram(): takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
+![waterheight and expected rainfall]
+(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/4e3ee439fc3c42b38411bc4d9b7a6fc90d10d846/input1.PNG)
 
 ### Other packages and functions used for data analysis (if any) ###
