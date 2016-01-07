@@ -15,8 +15,6 @@ Describe in specific terms the analysis component of the SDSS:
 
 The Input data for the scenario-city Arnhem is a Q-GIS-project including the following files.
   * a height-map (DEM) as a shape-file with polygons and heights as an attribute
-  * a landuse-map as a shape-file with polygons and a land-cover attribute
-  * a neighbourhood-map as a shape-file with polygons and a name-attribute ??
   * streets as shape-file with lines and a classification-attribute
   * POIs (classified in Police Station, Fire Station, Hospital, Doctor and Other) as a shapefile
   * escape Points (a city in each cardinal direction): Apeldoorn, Ede, Doetinchem, Nijmegen
