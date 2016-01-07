@@ -32,11 +32,11 @@ The following points represent also Input data, but this Input is chosen and set
  
  sketch figure
 
-Output: 
+The following components of the PlugIn-Output are provided depending on the chosen User Input variables: 
   * a layer that shows classified flooded areas as a shape-file with the attribute water height
   * a routing graph based on the existing street-layer
   * warning messages how to behave according to classification of current location
-  * forecast with expected rain fall, timestamp visualisation of rain-clouds movement over the area
+  * forecast-diagram of waterheight with expected rain fall, gif-file-visualisation of rain-clouds movement over the area
   * an image that shows analysis results
 
 
