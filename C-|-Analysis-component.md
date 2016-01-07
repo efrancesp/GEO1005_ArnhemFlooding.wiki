@@ -49,6 +49,6 @@ The following components of the PlugIn-Output are provided after analysis proced
 
   * createWaterLevelDiagram(): takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
 ![waterheight and expected rainfall]
-(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/4e3ee439fc3c42b38411bc4d9b7a6fc90d10d846/input1.PNG)
+(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/004a3a2ee4252847c8810570a1da0453aa8027d1/plot.png)
 
 ### Other packages and functions used for data analysis (if any) ###
