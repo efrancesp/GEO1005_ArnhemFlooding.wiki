@@ -20,8 +20,7 @@ The Input data for the scenario-city Arnhem is a Q-GIS-project including the fol
   * escape Points as a shape-file (a city in each cardinal direction): Apeldoorn, Ede, Doetinchem, Nijmegen
   * homes as a shape-file
 
-![QGIS-Project Input]
-(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/4e3ee439fc3c42b38411bc4d9b7a6fc90d10d846/input1.PNG)
+<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/4e3ee439fc3c42b38411bc4d9b7a6fc90d10d846/input1.PNG" width="500">
 
 
 The following points represent also Input data, but this Input is chosen and set by the User
