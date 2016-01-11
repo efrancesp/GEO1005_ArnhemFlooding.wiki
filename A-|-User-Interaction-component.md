@@ -48,4 +48,4 @@ But he also has personal questions, which may differ depending on the Jan's situ
 [4] Extra function which was not mentioned in the first sketches: a function to save the visualization (depending on the Users need).
 
 ![Graphical User Interface QGIS]
-(https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/gui_2.PNG?raw=true)
+(https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/e5f0830d5a8936e1ef5e354de1f6971677bc8c3c/figures/gui_2.PNG?raw=true)
