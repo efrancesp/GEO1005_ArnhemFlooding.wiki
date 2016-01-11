@@ -28,9 +28,9 @@ The following points represent also Input data, but this Input is chosen and set
   * location of the user
   * chosen destination (Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen) where the user wants to evacuate to
  
-<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="100">
+<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="200">
 
-<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="100">
+<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in1.PNG" width="200">
 
 The following components of the PlugIn-Output are provided after analysis procedure depending on the chosen User Input variables: 
   * a layer that shows classified flooded areas as a shape-file with the attribute water height
