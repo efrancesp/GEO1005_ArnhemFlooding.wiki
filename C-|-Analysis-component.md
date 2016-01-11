@@ -36,7 +36,7 @@ The following components of the PlugIn-Output are provided after analysis proced
   * a layer that shows classified flooded areas as a shape-file with the attribute water height
   * a routing graph based on the existing street-layer
   * warning messages directing how to behave according to the safety level of the current location
-  * forecast-diagram of waterheight with expected rain fall, gif-file-visualisation of rain-clouds movement over the area
+  * forecast-diagram of chosen waterheight plus expected rain fall, weather-rader-visualisation of rain-clouds movement over Netherlands
   * an image that shows analysis results
 
 
