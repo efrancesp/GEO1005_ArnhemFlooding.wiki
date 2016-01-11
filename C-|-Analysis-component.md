@@ -53,3 +53,5 @@ The following components of the PlugIn-Output are provided after analysis proced
 
 
 ### Other packages and functions used for data analysis (if any) ###
+  * _QtGui_: to display a gif-file as a QMovie-object
+  * _matplotlib_: to create the analysis diagram
