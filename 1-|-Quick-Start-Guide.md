@@ -6,3 +6,6 @@ Give an example of one task that demonstrates the plug-in use.
 
 # Scenario: Flooding in Arnhem #
 
+### Opening the given QGIS-project-file as a given scenario
+
+by using the open scenario button
