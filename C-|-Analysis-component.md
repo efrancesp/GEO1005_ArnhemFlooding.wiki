@@ -41,7 +41,7 @@ The following components of the PlugIn-Output are provided after analysis proced
 
 ### Spatial analysis algorithms used ###
 
-  * combine chosen waterheight and the height map = map with flooded layer (classified in water heights)
+  * Classification: (WaterLevel at Jan's location + Elevation at Jan's location) - Elevation of each polygon -> determines Depth of flooding in each polygon.  This determines a map classified by varying flooded layers (Safe, Risk, and Danger regions).
   * get the intersection parts of the street network and the map with flooded layer (using obstruction for routing in OpenStreetMap)!!out
 
 ### Functions created for data analysis ###
