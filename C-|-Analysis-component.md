@@ -17,7 +17,7 @@ The Input data for the scenario-city Arnhem is a QGIS-project including the foll
   * a height map (DEM) as a shape-file with polygons and heights as an attribute
   * streets as a shape-file with lines and a classification-attribute
   * POIs (classified in Police Station, Fire Station, Hospital, Doctor and Other) as a shapefile
-  * escape Points as a shape-file (a city in each cardinal direction): Apeldoorn, Ede, Doetinchem, Nijmegen
+  * escape Points as a shape-file (a city in each cardinal direction): Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen
   * homes as a shape-file
 
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/1bdfcbf36ee3ad6aa9b4839ee44f53a7c72212be/input2.PNG" width="150">
