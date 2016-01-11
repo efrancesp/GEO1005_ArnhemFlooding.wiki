@@ -42,11 +42,12 @@ The following components of the PlugIn-Output are provided after analysis proced
 ### Spatial analysis algorithms used ###
 
   * combine chosen waterheight and the height map = map with flooded layer (classified in water heights)
-  * get the intersection parts of the street network and the map with flooded layer (using obstruction for routing in OpenStreetMap)
+  * get the intersection parts of the street network and the map with flooded layer (using obstruction for routing in OpenStreetMap)!!out
 
 ### Functions created for data analysis ###
 
   * getLocalElevation(self,point): after clicking on the map, a point is temporary saved (def enterLocation(self) and def getPoint(self, mapPoint, mouseButton)) and this point is used to get the intersecting polygon and its height
+  * def getNetwork(self)
   * createWaterLevelDiagram(): takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
 
 
