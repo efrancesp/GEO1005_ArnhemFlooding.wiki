@@ -11,7 +11,7 @@ Describe all the features related to user interface and user workflow. It should
 
 ### Description of one Use Case for the selected scenario
 
-The selected scenario is located in the city _Arnhem_ belonging to the province _Gelderland_ close to the river _Nederrijn_ with round about 736.100 inhabitants. The Situation is a partially flooded city due to a huge volume of rainfall and the river bursting his banks. The weather forecast for the region Arnhem is predicting lasting rain and storms. 
+The selected scenario is located in the city _Arnhem_ belonging to the province _Gelderland_ near the _Nederijn River_ with around about 736.100 inhabitants. The Situation is a partially flooded city due to a huge volume of rainfall and the river overflowing its banks. The weather forecast for the region Arnhem is predicting lasting rain and storms. 
 
 So our Plugin-User is interested in general information like:
   *  how city areas of Arnhem are affected by his own chosen water height regarding to the actual water height or to an forecast water height? 
