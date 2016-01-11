@@ -46,9 +46,9 @@ The following components of the PlugIn-Output are provided after analysis proced
 
 ### Functions created for data analysis ###
 
-  * getLocalElevation(self,point): after clicking on the map, a point is temporary saved (def enterLocation(self) and def getPoint(self, mapPoint, mouseButton)) and this point is used to get the intersecting polygon and its height
+  * _getLocalElevation(self,point)_: after clicking on the map, a point is temporary saved (_def enterLocation(self)_ and _def getPoint(self, mapPoint, mouseButton)_) and this point is used to get the intersecting polygon and its height
   * def getNetwork(self)
-  * createWaterLevelDiagram(): takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
+  * _createWaterLevelDiagram()_: takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
 
 
 
