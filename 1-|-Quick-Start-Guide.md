@@ -6,6 +6,10 @@ Give an example of one task that demonstrates the plug-in use.
 
 # Scenario: Flooding in Arnhem #
 
-### Opening the given QGIS-project-file as a given scenario
+### Scenario Button
 
-by using the open scenario button
+Opening the given QGIS-project-file as a given scenario
+
+### Get Location Button
+
+click on the map to set a point and get a location
