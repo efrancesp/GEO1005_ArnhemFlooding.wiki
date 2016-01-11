@@ -13,12 +13,12 @@ Describe all the features related to user interface and user workflow. It should
 
 The selected scenario is located in the city _Arnhem_ belonging to the province _Gelderland_ near the _Nederijn River_ with around about 736.100 inhabitants. The Situation is a partially flooded city due to a huge volume of rainfall and the river overflowing its banks. The weather forecast for the region Arnhem is predicting lasting rain and storms. 
 
-So our Plugin-User is interested in general information like:
+Our Plugin-User, Jan, is interested in general information like:
   *  how city areas of Arnhem are affected by his own chosen water height regarding to the actual water height or to an forecast water height? 
   *  how is the weather forecast for the upcoming dates?
   *  how should I behave depending on the water height, when is my house not safe anymore? 
 
-But he has also personal questions, which may differ depending on the User's situation, like:
+But he also has personal questions, which may differ depending on the Jan's situation, like:
   *  which water height is getting my home into danger
   *  which personal POIs are still reachable? 
   *  which is my fastest escape to one of the cardinal directions from my POI?
