@@ -9,7 +9,7 @@ Describe the objective of the SDSS with reference to the chosen scenario. List, 
 
 # Scenario: Flooding in Arnhem #
 
-If storms and heavy rain hit a city such as Arnhem, flooding can quickly escalate emanating from the Nederijn River running through the center of the city.  It is important to analyze all available information in order to direct people to safety in such a disaster. A suitable tool for disaster management is a Spatial Decision Support Systems (SDSS), which combines data about the city infrastructure, weather conditions, flooding forecast and evacuation routes. With this system, individuals can independently determine the situation of the homes and family members to quickly take action toward safety.
+If storms and heavy rain hit a city such as Arnhem, flooding can quickly escalate emanating from the Nederijn River running through the center of the city.  It is important to analyze all available information in order to direct people to safety in such a disaster. A suitable tool for disaster management is a Spatial Decision Support Systems (SDSS), which combines data about the city infrastructure, weather conditions, flooding forecast and evacuation routes. With this system, individuals can independently determine the situation of their homes and family members to quickly take action toward safety.
 
 ### User Interaction ###
 
@@ -26,8 +26,8 @@ The SDSS model contains many combined sources of data to give Jan the informatio
 * POIs: location, name, and category of emergency needs such as hospitals and police stations
 * Escape Points: location, direction, distance, and time used as destination point for evacuation
 * Roads: network of traffic routes attainable as escape routes
-* Weather: Real-time radar image of rain fall in the area (Buienradar) also used for prediction
-* Projected Water Height: chosen water height specified by the user based on location to visualize future condition
+* Weather: Radar image of rain fall in the area (from Buienradar) used for prediction
+* Projected Water Height: chosen water height, specified by the user, based on location to visualize future conditions
 
 ### Analysis ###
 
@@ -36,13 +36,13 @@ Analyzing Jan's condition is a compilation of the data layers named above.  The 
 * Vector DEM polygons: Conversion of raster height map to vector for city of Arnhem
 * Water height + DEM: take input water height or use default to determine water height of each polygon
 * Classification: determine safety level of each polygon based on water height
-* Safety map color-coding: union of houses and roads with classified DEM polygons (red = danger, etc.)
-* Routing: safe roads to link starting house to evacuation city or POI vie escape route (avoiding flooded roads)
+* Routing: evacuation routes out of the city via POIs or point click user input
+* Prediction: local weather forecast rain volume charted from online sources for prediction estimates
 
 ### Visualization ###
 
-The SDSS interface is an interactive map that visually presents flooding classified with the Dutch standards of safety.  Users like Jan can zoom into their location or other locations of interest, such as a family member's home, to determine how critical the flooding is.  Included in the map are locations of emergency resources such as police stations and hospitals.  The user can select these points of interest, other locations, or evacuation directions to get the shortest and safest route printed to the map.  Additionally, the user can view current radar weather forecasts from Buienradar to predict the amount of rainfall they can expect to see in the next few hours.  They can then input this predicted water level and the map will display the flooding results for that prediction.  In this way, the user can make the best possible decision of action.
+The SDSS interface is an interactive map that visually presents flooding classified with the Dutch standards of safety.  Users like Jan can zoom into their location or other locations of interest, such as a family member's home, to determine how critical the flooding is.  Included in the map are locations of emergency resources such as police stations and hospitals.  The user can select these points of interest, other locations, or evacuation directions to get the shortest and safest route printed to the map.  Additionally, the user can view radar weather forecasts from Buienradar to predict the amount of rainfall they can expect to see in the next few hours.  They can then input this predicted water level for their area and the map will display the updated flooding results.  In this way, the user can make the best possible decision of action.
 
 ### Reporting ###
 
-The output of the SDSS is information about the state of the user's location or the location they choose.  This includes any predictions they may have made along with current safe routes they can use to efficiently get to the places they need to reach at such a critical time.  This map can be internally save and printed to local machine for use on-the-go.  The SDSS is updated in real-time as the disaster progresses, always providing up-to-date hazards and warnings.
+The output of the SDSS is information about the state of the user's location or the location they select.  This includes any predictions they may have made along with current routes they can use to efficiently get to the places they need to reach at such a critical time.  This map can be internally saved and printed to a local machine for use on-the-go.  The SDSS is updated in real-time as the disaster progresses, always providing up-to-date hazards and warnings.
