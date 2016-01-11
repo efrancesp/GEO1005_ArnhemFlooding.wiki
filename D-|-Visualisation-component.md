@@ -31,4 +31,4 @@ The most important visualization function of this plugin is the water level plot
 
 Additionally, the weather data is linked from second-party websites such as Buinenradar.  The gif below is a map of current weather conditions over the Netherlands.  This is a quick visualization reminder for users about what they can expect in the coming hours.  Using this and the plot of rainfall, also provided, users like Jan can guess how much flooding they expect in a few hours time and update the flooding map accordingly.
 
-![](http://api.buienradar.nl/Image/image.ashx?k=1&l=1&uid=634245888666366337)
+![](http://www.buienradar.nl/image/?type=forecast3hourszozw&fn=buienradarnl-1x1-ani700-verwachting-3uur.gif)
