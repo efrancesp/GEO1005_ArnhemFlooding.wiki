@@ -25,7 +25,7 @@ The Input data for the scenario-city Arnhem is a QGIS-project that includes the 
   * Homes: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
   * Elevation (DEM): a shape-file with polygons features and attributed average elevation per polygon
  
-<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/77f1ae8382a7a4889b59ff8b41836cea1a998271/figures/input3.PNG" width="150">
+<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/1bdfcbf36ee3ad6aa9b4839ee44f53a7c72212be/input2.PNG" width="150">
 
 The remaining input shapefiles of the project are placeholders that will be updated to create the final output (see below).
 
@@ -42,12 +42,12 @@ The following represent additional user-chosen / user-set Input data collected b
 
 The following components of the plugin output are provided after the analysis procedure has been completed- all depending on the chosen input variables:
 
-  * Crowd Source: a layer that saves input water levels and locations from user input
-  * Routes: a routing graph based on the existing street-layer and input origin / destination points
-  * FloodedArea: a layer that shows classified flooded areas (> 1m water) as a shape-file with the attributed water height
-  * RiskArea: a layer that shows classified risk areas (> 0.5m water) as a shape-file with the attributed water height
-  * Warning Messages: top panel; direct how to behave according to the safety level of the current location (Dutch safety standards)
-  * forecast-diagram of chosen waterheight plus expected rain fall, weather-rader-visualisation of rain-clouds movement over Netherlands
+  * _Crowd Source_: a layer that saves input water levels and locations from user input
+  * _Routes_: a routing graph based on the existing street-layer and input origin / destination points
+  * _FloodedArea_: a layer that shows classified flooded areas (> 1m water) as a shape-file with the attributed water height
+  * _RiskArea_: a layer that shows classified risk areas (> 0.5m water) as a shape-file with the attributed water height
+  * _Warning Messages_: top panel; direct how to behave according to the safety level of the current location (Dutch safety standards)
+  * _Forecast Diagram_: chosen water height plus expected rain fall, weather radar visualization of rain-clouds movement over Netherlands
 
 ### Spatial analysis algorithms used ###
 
