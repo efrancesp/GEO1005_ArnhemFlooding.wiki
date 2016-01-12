@@ -39,7 +39,7 @@ But he also has personal questions, which may differ depending on the Jan's situ
 (https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/b7ac6d3b0bff1a8cf674c91dca122fbbd54f69e6/GUI_with_numbers.PNG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
 
-[1] Heading, Logo and PlugIn and Scenario Description
+[1] Heading, Logo, PlugIn and Scenario Description and Open Scenario Button
 
 [2] Functions to get own location, to select an origin and to chose a given cardinal direction city. Finally a new street network, that is still intact, is calculated.
 
