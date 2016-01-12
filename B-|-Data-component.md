@@ -19,10 +19,9 @@ Since the application should be freely accessible to each and every user, all da
 
 ### Input format ###
 The basemap is a QGIS project composed of the following layers:
-* background - PDOK - WMTS Raster
-* height area - AHN - vectorized POLYGON Shapefile
+* elevation - AHN - vectorized POLYGON Shapefile
 * roads - OpenStreetMap - POLYLINE Shapefile
-* houses - OpenStreetMap - POLYGON Shapefile
+* homes - OpenStreetMap - POLYGON Shapefile
 * escape points - CSV
 * POIs - CSV containing four different type classes
 
