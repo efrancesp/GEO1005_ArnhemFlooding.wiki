@@ -50,4 +50,5 @@ But he also has personal questions, which may differ depending on the Jan's situ
 
 [4] Extra function which was not mentioned in the first sketches: a function to save the visualization (depending on the Users need).
 
-<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/e300e359595b29a41728ed590908cb6a197c7fa2/figures/gui_5.PNG" width="550">
+![Graphical User Interface QGIS]
+(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/b054ba58194432f0e4cd19ac81872f2828a4f114/figures/gui.png)
