@@ -42,7 +42,7 @@ But he also has personal questions, which may differ depending on the Jan's situ
 (https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/b7ac6d3b0bff1a8cf674c91dca122fbbd54f69e6/GUI_with_numbers.PNG)
 ### Screenshots of the actual GUI and application window in its various states, to demonstrate specific features ###
 
-[1] Heading, Logo, PlugIn and Scenario Description and Open Scenario Button
+[1] Heading, Logo, PlugIn and Open Scenario Button
 
 [2] Option to choose a Destination Layer (POIs(Escape-Points) and its Attribute. Another option to choose a water height for the choosen location afterwards by clicking on the map (Button Get Location).
 
