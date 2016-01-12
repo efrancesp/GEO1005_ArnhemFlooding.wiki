@@ -8,7 +8,7 @@ Give an example of one task that demonstrates the plug-in use.
 
 ### Open Plugin and Scenario
 
-After opening the _Flood Escape_ plugin, the first thing you need to do is to open the scenario containing all the data you need. You can open it by clicking the **Open Scenario** button and then finding the project file _Basemap.qgs_ delivered to you with the plugin. You can find it in the folder _Final Shapefiles_. You are now ready to assess your situation.
+Though the application is named _Flood Escape_, the plugin you will find in the Plugin Manager in QGIS is called _Interface Experiment_. After opening the _Flood Escape_ plugin, the first thing you need to do is to open the scenario containing all the data you need. You can open it by clicking the **Open Scenario** button and then finding the project file _Basemap.qgs_ delivered to you with the plugin. You can find it in the folder _Final Shapefiles_. You are now ready to assess your situation.
 
 ### Add Basic Information
 
