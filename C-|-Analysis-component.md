@@ -13,22 +13,26 @@ Describe in specific terms the analysis component of the SDSS:
 
 ### Analysis workflow from input to output ###
 
+The analysis function of this SDSS plugin takes geographical data, infrastructure information, and weather conditions of Arnhem to provide the user with a map of flooded and risk areas.
+
 #### Input Parameters ####
 
-The Input data for the scenario-city Arnhem is a QGIS-project includes the following files:
-  * Height Map (DEM): a shape-file with polygons features and attributed average elevation per polygon
-  * Streets: a shape-file with polylines used for routing
-  * POIs: a shapefile classified by Police Station, Fire Station, Hospital, Doctor, or Other and location coordinates
-  * Escape Points: a shape-file of cities in each evacuation direction (Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen)
-  * Houses: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
+The Input data for the scenario-city Arnhem is a QGIS-project that includes the following shapefiles:
 
+  * Escape_Points: a shape-file of cities in each evacuation direction (Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen)
+  * POIs: a shapefile classified by Police Station, Fire Station, Hospital, Doctor, or Other and location coordinates
+  * Roads: a shape-file with polyline roads used for routing
+  * Homes: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
+  * Elevation (DEM): a shape-file with polygons features and attributed average elevation per polygon
+ 
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/1bdfcbf36ee3ad6aa9b4839ee44f53a7c72212be/input2.PNG" width="150">
 
-The following points represent the user-chosen / user-set Input data:
-  * Destination: user-specified evacuation destination (cities: Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen or POIs)
-  * Location: user-specified coordinate location, or any other selected point on the map, POIs, or Escape-Points, used for calculation
+The remaining input shapefiles of the project are placeholders that will be updated to create the final output (see below).
+
+The following represent additional user-chosen / user-set Input data collected by the plugin:
+  * Destination (and Layer): user-specified evacuation destination (for Escape_Point layer: Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen and POIs layer)
   * Waterheight: water level in cm., specified by the user, for a chosen location
- 
+  * Location: user-specified coordinate location, or any other click-selected point on the map canvas, POIs, or Escape-Points, used for calculation
  
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="350">
 
@@ -36,13 +40,14 @@ The following points represent the user-chosen / user-set Input data:
 
 #### Output Parameters ####
 
-The following components of the PlugIn-Output are provided after analysis procedure depending on the chosen User Input variables: 
-  * a layer that shows classified flooded areas as a shape-file with the attribute water height
-  * a routing graph based on the existing street-layer
-  * warning messages directing how to behave according to the safety level of the current location
-  * forecast-diagram of chosen waterheight plus expected rain fall, weather-rader-visualisation of rain-clouds movement over Netherlands
-  * an image that shows analysis results
+The following components of the plugin output are provided after the analysis procedure has been completed- all depending on the chosen input variables:
 
+  * Crowd Source: a layer that saves input water levels and locations from user input
+  * Routes: a routing graph based on the existing street-layer and input origin / destination points
+  * FloodedArea: a layer that shows classified flooded areas (> 1m water) as a shape-file with the attributed water height
+  * RiskArea: a layer that shows classified risk areas (> 0.5m water) as a shape-file with the attributed water height
+  * Warning Messages: top panel; direct how to behave according to the safety level of the current location (Dutch safety standards)
+  * forecast-diagram of chosen waterheight plus expected rain fall, weather-rader-visualisation of rain-clouds movement over Netherlands
 
 ### Spatial analysis algorithms used ###
 
