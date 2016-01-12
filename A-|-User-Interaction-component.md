@@ -25,6 +25,9 @@ But he also has personal questions, which may differ depending on the Jan's situ
 
 ### Diagram of the user experience workflow ###
 
+![Use Case Diagram]
+(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/6025f613c5dcf7a81940f11019b1dd5b4e605331/figures/user_case.PNG)
+
 ### Explanation of the GUI concept, using sketches and diagrams ###
 [1] The biggest part of the Graphical User Interface (GUI) is used for the visualization of the analysed data like the flooded city area or the escape routing. The user can move the his screen section after his interests, he can zoom in and out and can use general Q-GIS tools like the "Identifiy Feature"-tool. 
 
