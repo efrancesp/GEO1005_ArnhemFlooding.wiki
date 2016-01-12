@@ -19,20 +19,22 @@ The analysis function of this SDSS plugin takes geographical data, infrastructur
 
 The Input data for the scenario-city Arnhem is a QGIS-project that includes the following shapefiles:
 
-  * Escape_Points: a shape-file of cities in each evacuation direction (Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen)
-  * POIs: a shapefile classified by Police Station, Fire Station, Hospital, Doctor, or Other and location coordinates
-  * Roads: a shape-file with polyline roads used for routing
-  * Homes: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
-  * Elevation (DEM): a shape-file with polygons features and attributed average elevation per polygon
+  * _Escape_Points_: a shape-file of cities in each evacuation direction (Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen)
+  * _POIs_: a shapefile classified by Police Station, Fire Station, Hospital, Doctor, or Other and location coordinates
+  * _Roads_: a shape-file with polyline roads used for routing
+  * _Homes_: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
+  * _Elevation_ (DEM): a shape-file with polygons features and attributed average elevation per polygon
  
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/77f1ae8382a7a4889b59ff8b41836cea1a998271/figures/input3.PNG" width="150">
 
 The remaining input shapefiles of the project are placeholders that will be updated to create the final output (see below).
 
 The following represent additional user-chosen / user-set Input data collected by the plugin:
-  * Destination (and Layer): user-specified evacuation destination (for Escape_Point layer: Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen and POIs layer)
-  * Waterheight: water level in cm., specified by the user, for a chosen location
-  * Location: user-specified coordinate location, or any other click-selected point on the map canvas, POIs, or Escape-Points, used for calculation
+  * _Destination_ (and Layer): user-specified evacuation destination (for Escape_Point layer: Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen and POIs layer)
+  * _Waterheight_: water level in cm., specified by the user, for a chosen location
+  * _Location_: user-specified coordinate location, or any other click-selected point on the map canvas, POIs, or Escape-Points, used for calculation
+  * _Predicted Waterheight_: additional input for specifying water level predictions
+  * _Alternate Start Point_: additional point used for route calculation
  
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="350">
 
