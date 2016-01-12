@@ -21,7 +21,7 @@ The Input data for the scenario-city Arnhem is a QGIS-project that includes the 
 
   * _Escape_Points_: a shape-file of cities in each evacuation direction (Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen)
   * _POIs_: a shapefile classified by Police Station, Fire Station, Hospital, Doctor, or Other and location coordinates
-  * _Roads_: a shape-file with polyline roads used for routing
+  * _Roads_: a shape-file with polyline roads used for routing cropped around the city
   * _Homes_: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
   * _Elevation_ (DEM): a shape-file with polygons features and attributed average elevation per polygon
  
@@ -53,14 +53,13 @@ The following components of the plugin output are provided after the analysis pr
 
 ### Spatial analysis algorithms used ###
 
-  * Classification: (WaterLevel at Jan's location + Elevation at Jan's location) - Elevation of each polygon -> determines Depth of flooding in each polygon.  This determines a map classified by varying flooded layers (Safe, Risk, and Danger regions).
+  * _Classification_: (WaterLevel at Jan's location + Elevation at Jan's location) - Elevation of each polygon -> determines Depth of flooding in each polygon.  This determines a map classified by varying flooded layers (Safe, Risk, and Flooded regions).
 
 ### Functions created for data analysis ###
 
-  * combination of functions, so after clicking on the map, a point is temporary saved and this point is used to get the intersecting polygon and its height
-  * Routing function that is calculating a routing graph from a chosen point or a selected POIs/Escape-Points to another POIs/Escape-Points
-  * a function that takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
-
+  * _Point Click_: used by a combination of functions; after clicking on the map, a point is temporarily saved and this point is used to get the intersecting polygon and its height
+  * _Routing_: calculates a routing graph from a chosen point or a selected POI / Escape_Point to another POI / Escape_Point
+  * _Weather_: a function that takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
 
 
 ### Other packages and functions used for data analysis (if any) ###
