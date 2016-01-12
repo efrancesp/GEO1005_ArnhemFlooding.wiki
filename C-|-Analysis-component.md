@@ -62,6 +62,6 @@ The following components of the plugin output are provided after the analysis pr
   * _Weather_: a function that takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
 
 
-### Other packages and functions used for data analysis (if any) ###
+### Other packages and functions used for data analysis ###
   * _QtWebKit_: to display a QWebView and to open QWebPages
   * _matplotlib_: to create the analysis diagram
