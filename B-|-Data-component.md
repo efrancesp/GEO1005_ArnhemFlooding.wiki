@@ -30,9 +30,10 @@ The basemap is a QGIS project composed of the following layers:
 
 ### Output format ###
 According to user input the following layers will be added to the basemap:
-* obstacles - POLYGON Shapefile
-* temporary network - POLYLINE Shapefile
-* escape route - POLYLINE Shapefile
+* crowd source - POINT shapefile
+* routes - POLYLINE Shapefile
+* flooded area - POLYGON Shapefile
+* risk area - POLYGON Shapefile
 
 Also, a PNG image can be created from the visible canvas.
 
