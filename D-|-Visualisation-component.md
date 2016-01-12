@@ -28,7 +28,7 @@ The SDSS interface is an interactive map that visually presents flooding classif
 
 The main visualization functions of this plugin are the water level plotting and routing functions.  Here the user can instantly determine his or her situation and get the feedback they need to make informed decisions.  To calculate the water level, we consider the vector-based elevation data divided into polygons of 'equal' height.  We determine whether the water level has reached the specific height of a polygon.  If it has, we classify the polygon area as 'flooded' and give it a dark blue color.  The next level is colored light blue as to indicate a 'risk', water could quickly be approaching.  Areas that are more or less 'safe' at the moment are given no shading and are marked safe.
 
-### Other packages and functions used for data visualization (if any) ###
+### Other packages and functions used for data visualization ###
 
 Additionally, weather data is linked from a second-party website, Buinenradar.  The gif below (and included in our plugin) is a map of current radar weather conditions over the Netherlands.  This is a quick visualization reminder for users about what they can expect in the coming hours.  Using this and the plot of rainfall, also provided as a pop-up, users like Jan can guess how much flooding they expect in a few hours time and update the flooding map accordingly.
 
