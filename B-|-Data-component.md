@@ -26,7 +26,7 @@ The basemap is a QGIS project composed of the following layers:
 * POIs - CSV containing four different type classes
 
 ### Data (structure) requirements ###
-![UML Class Diagram](https://github.com/efrancesp/GEO1005_ArnhemFlooding/blob/master/UML.JPG)
+![UML Class Diagram](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/5b0346ae6a54eb99e639fce366d3b3c960b8aabd/figures/UML%20new.JPG)
 
 ### Output format ###
 According to user input the following layers will be added to the basemap:
