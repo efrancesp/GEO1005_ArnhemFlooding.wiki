@@ -23,9 +23,9 @@ The Input data for the scenario-city Arnhem is a QGIS-project including the foll
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/1bdfcbf36ee3ad6aa9b4839ee44f53a7c72212be/input2.PNG" width="150">
 
 
-The following points represent also Input data, but this Input is chosen and set by the User:
+The following points represent the user-chosen / user-set Input data:
   * waterheight chosen by the user
-  * origion: location of the user or any other selected point on the map/ POIs/ Escape-Points
+  * origin: location of the user or any other selected point on the map/ POIs/ Escape-Points
   * chosen destination (Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen) where the user wants to evacuate to/ POIs
  
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="350">
