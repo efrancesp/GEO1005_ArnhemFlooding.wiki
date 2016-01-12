@@ -26,7 +26,7 @@ Note: Since this plugin also collects crowdsourced data, every clicked point and
 
 ### Water Height
 
-Right after specifying your location, a pop up window appears displaying the local elevation of your current location and a plot of the water height you specified for that location, updated with real-time weather forecasting for the next five days. The **Water Height** tab that is activated at the bottom of the plugin displays another map containing live rainfall radar predictions from Buienradar. You can also click the **View Real Time** button below this map, to view the latest version uploaded by _Buienradar.nl_.
+Right after specifying your location, a pop up window appears displaying the local elevation of your current location and a plot of the water height you specified for that location, updated with real-time weather forecasting for the next five days. The **Water Height** tab that is activated at the bottom of the plugin displays another map containing live rainfall radar predictions from Buienradar. If the radar image is too small to see, click the **View Real Time** button below this map, to view the latest version uploaded by _Buienradar.nl_.
 
 By now, the map on your screen may have changed according to the current flood levels. The light blue areas are _Risk Areas_ where the water is above 50 centimeters, and the dark blue areas are _Flooded Areas_, where the water levels have reached at least 1 meter. According to the water height in your current location a warning message will show up at the top of your screen, advising your best options. Unless the message is _Critical_, it will only be visible for 20 seconds but you have the option to pause the message at the very left side of the message.
 
