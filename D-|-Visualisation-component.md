@@ -16,19 +16,20 @@ The SDSS interface is an interactive map that visually presents flooding classif
 
 ### Design characteristics of individual elements ###
 
-* Elevation: [semi-transparent blue to red color ramp] background coloring, typical DEM colors
-* Water Level: [red to yellow to green] intuitively based on danger level
+* Elevation: [semi-transparent grayscale color ramp] background coloring, not the focus
+* Flooding / Risk Levels: [dark / light blue] intuitively water colored to determine intensity of flooding
 * Roads: [light gray] subtle, actual color of roads
 * Homes: [subtle dark purple] enough to see when zoomed-in, but not the focal point of the map
-* Escape Directions: [red arrows] stands out and red indicates emergency
-* POIs: [stars in shades of green] star shape stands out but shades of green show they are related but not critical for everyone's use
+* Escape Directions: [bright green arrows] stands out and green indicates safety
+* POIs: [stars in shades of orange] star shape stands out but shades of orange show they are related but not critical for everyone's use
+* Crowd Source Data: [light green circle points] subtly show data that other users have previously submitted
 
 ### Functions created for data visualization ###
 
-The most important visualization function of this plugin is the water level plotting.  Here the user can instantly determine his or her situation and get the feedback they need to make informed decisions.  To calculate the water level, we consider the vector-based elevation data divided into polygons of 'equal' height.  We determine whether the water level has reached the specific height of a polygon.  If it has, we classify the polygon area as in danger and give it a red color.  The next level is colored yellow as to indicate warning, water could quickly be approaching.  Areas that are more or less 'safe' at the moment are given green shading and are marked safe.
+The main visualization functions of this plugin are the water level plotting and routing functions.  Here the user can instantly determine his or her situation and get the feedback they need to make informed decisions.  To calculate the water level, we consider the vector-based elevation data divided into polygons of 'equal' height.  We determine whether the water level has reached the specific height of a polygon.  If it has, we classify the polygon area as 'flooded' and give it a dark blue color.  The next level is colored light blue as to indicate a 'risk', water could quickly be approaching.  Areas that are more or less 'safe' at the moment are given no shading and are marked safe.
 
 ### Other packages and functions used for data visualization (if any) ###
 
-Additionally, the weather data is linked from second-party websites such as Buinenradar.  The gif below is a map of current weather conditions over the Netherlands.  This is a quick visualization reminder for users about what they can expect in the coming hours.  Using this and the plot of rainfall, also provided, users like Jan can guess how much flooding they expect in a few hours time and update the flooding map accordingly.
+Additionally, weather data is linked from a second-party website, Buinenradar.  The gif below (and included in our plugin) is a map of current radar weather conditions over the Netherlands.  This is a quick visualization reminder for users about what they can expect in the coming hours.  Using this and the plot of rainfall, also provided as a pop-up, users like Jan can guess how much flooding they expect in a few hours time and update the flooding map accordingly.
 
 ![](http://www.buienradar.nl/image/?type=forecast3hourszozw&fn=buienradarnl-1x1-ani700-verwachting-3uur.gif)
