@@ -13,6 +13,8 @@ Describe in specific terms the analysis component of the SDSS:
 
 ### Analysis workflow from input to output ###
 
+#### Input Parameters ####
+
 The Input data for the scenario-city Arnhem is a QGIS-project includes the following files:
   * Height Map (DEM): a shape-file with polygons features and attributed average elevation per polygon
   * Streets: a shape-file with polylines used for routing
@@ -31,6 +33,8 @@ The following points represent the user-chosen / user-set Input data:
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="350">
 
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in1.PNG" width="350">
+
+#### Output Parameters ####
 
 The following components of the PlugIn-Output are provided after analysis procedure depending on the chosen User Input variables: 
   * a layer that shows classified flooded areas as a shape-file with the attribute water height
