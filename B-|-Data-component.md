@@ -38,8 +38,8 @@ According to user input the following layers will be added to the basemap:
 Also, a PNG image can be created from the visible canvas.
 
 ### Functions created for data handling ###
-The main functionality of the application is the classification of each area according to relative water height. In order to do this, areas need to be made up of polygons attributed with their heights. Since height maps are available as rasterfiles, they are converted into polygons containing all city areas with the same elevation.
-The user inputs water height as a cumulative value, representing the height above average. The program calculates the difference as relative waterheight, classifying these according to set flood thresholds.
-Every area exceeding the danger threshold is copied into a new layer as a traffic obstruction, around which escape routes need to be calculated. This is done by first creating a temporary network from roads minus obstacles, then calculating an escape route. As origin point, the user can choose either a house or a Point of Interest, and as destination, a Point of Interest or one out of four escape directions.
+The main functionality of the application is the classification of each area according to relative water height. In order to do this, areas need to be made up of polygons attributed with their heights. Since height maps are available as raster files, they were manually converted into polygons containing all city areas with average relatively equal elevation.
 
-### Other packages and functions used for data handling (if any) ###
+The user inputs water height as a cumulative value, representing the water level above average. The program calculates the difference as relative waterheight, classifying these according to set flood thresholds.
+
+The road network is then used for calculating an escape route. As origin point, the user can choose either a point click on the canvas, a house, or a POI, and as destination, a POI or one of the five evacuation directions.
