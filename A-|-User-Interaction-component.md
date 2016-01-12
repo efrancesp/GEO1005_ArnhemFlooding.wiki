@@ -44,9 +44,9 @@ But he also has personal questions, which may differ depending on the Jan's situ
 
 [1] Heading, Logo, PlugIn and Open Scenario Button
 
-[2] Option to choose a Destination Layer (POIs(Escape-Points) and its Attribute. Another option to choose a water height for the choosen location afterwards by clicking on the map (Button Get Location).
+[2] Option to choose a Destination Layer (POIs/Escape-Points) and its Attribute. Another option is to choose a water height for the current location the user will specify on the map (Button Get Location).
 
-[3] A Tab-Widget to offer the Routing option on the first page by choosing Origin Layer and its Attribute, the same way like selecting the Destination. The Second Tab shows a up-to-date weather radar view, with the option to open the buienradar-Website in a new Window. The third tab guides to these Wiki entries to offer the User more background Information for the PlugIn.
+[3] A Tab-Widget to offer the Routing option on the first page by choosing Origin Layer and its Attribute, the same way like selecting the Destination, in stead of the clicked point as Origin. The Second Tab shows an up-to-date weather radar view, with the option to open the buienradar-Website in a new Window. The third tab guides to these Wiki entries to offer the User more background Information for the PlugIn.
 
 [4] Extra function which was not mentioned in the first sketches: a function to save the visualization (depending on the Users need).
 
