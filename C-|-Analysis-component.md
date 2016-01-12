@@ -25,7 +25,7 @@ The Input data for the scenario-city Arnhem is a QGIS-project that includes the 
   * Homes: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
   * Elevation (DEM): a shape-file with polygons features and attributed average elevation per polygon
  
-<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/1bdfcbf36ee3ad6aa9b4839ee44f53a7c72212be/input2.PNG" width="150">
+<img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/77f1ae8382a7a4889b59ff8b41836cea1a998271/figures/input3.PNG" width="150">
 
 The remaining input shapefiles of the project are placeholders that will be updated to create the final output (see below).
 
