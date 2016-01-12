@@ -13,20 +13,20 @@ Describe in specific terms the analysis component of the SDSS:
 
 ### Analysis workflow from input to output ###
 
-The Input data for the scenario-city Arnhem is a QGIS-project including the following files:
-  * a height map (DEM) as a shape-file with polygons and heights as an attribute
-  * streets as a shape-file with lines and a classification-attribute
-  * POIs (classified in Police Station, Fire Station, Hospital, Doctor and Other) as a shapefile
-  * escape Points as a shape-file (a city in each cardinal direction): Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen
-  * homes as a shape-file
+The Input data for the scenario-city Arnhem is a QGIS-project includes the following files:
+  * Height Map (DEM): a shape-file with polygons features and attributed average elevation per polygon
+  * Streets: a shape-file with polylines used for routing
+  * POIs: a shapefile classified by Police Station, Fire Station, Hospital, Doctor, or Other and location coordinates
+  * Escape Points: a shape-file of cities in each evacuation direction (Apeldoorn, Ede, Den Bosch, Doetinchem, Nijmegen)
+  * Houses: a shape-file of OpenStreetMap buildings filtered by size (buildings greater than 5 sq.m but less than 600 sq.m)
 
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/1bdfcbf36ee3ad6aa9b4839ee44f53a7c72212be/input2.PNG" width="150">
 
-
 The following points represent the user-chosen / user-set Input data:
-  * waterheight chosen by the user
-  * origin: location of the user or any other selected point on the map/ POIs/ Escape-Points
-  * chosen destination (Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen) where the user wants to evacuate to/ POIs
+  * Destination: user-specified evacuation destination (cities: Apeldoorn, Ede, Doetinchem, Den Bosch or Nijmegen or POIs)
+  * Location: user-specified coordinate location, or any other selected point on the map, POIs, or Escape-Points, used for calculation
+  * Waterheight: water level in cm., specified by the user, for a chosen location
+ 
  
 <img src="https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/709cf8faddff360cd2fe0017cea2bbbc5e12824f/figures/in.PNG" width="350">
 
