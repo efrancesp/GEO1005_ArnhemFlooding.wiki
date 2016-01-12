@@ -15,8 +15,9 @@ Describe in specific terms the visualisation component of the SDSS:
 The SDSS interface is an interactive map that visually presents flooding classified with the Dutch standards of safety. Users like Jan can zoom into their location or other locations of interest, such as a family member's home, to determine how critical the flooding is. Included in the map are locations of emergency resources such as police stations and hospitals. The user can select these points of interest, other locations, or evacuation directions to get the shortest and safest route printed to the map. Additionally, the user can view current radar weather forecasts from Buienradar to predict the amount of rainfall they can expect to see in the next few hours. They can then input this predicted water level and the map will display the flooding results for that prediction. In this way, the user can make the best possible decision of action.
 
 ### Design characteristics of individual elements ###
+![]
+(https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/754de3dcd5a36d75f9eedd039a3048d9e0a4ceff/figures/flooded%20areas.png)
 
-https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/754de3dcd5a36d75f9eedd039a3048d9e0a4ceff/figures/flooded%20areas.png
 
 * Elevation: [semi-transparent grayscale color ramp] background coloring, not the focus
 * Flooding / Risk Levels: [dark / light blue] intuitively water colored to determine intensity of flooding
