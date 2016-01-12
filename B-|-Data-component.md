@@ -22,8 +22,8 @@ The basemap is a QGIS project composed of the following layers:
 * elevation - AHN - vectorized POLYGON Shapefile
 * roads - OpenStreetMap - POLYLINE Shapefile
 * homes - OpenStreetMap - POLYGON Shapefile
-* escape points - CSV
-* POIs - CSV containing four different type classes
+* escape points - CSV to POINTS Shapefile
+* POIs - CSV to POINTS Shapefile containing four different type classes
 
 ### Data (structure) requirements ###
 ![UML Class Diagram](https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/5b0346ae6a54eb99e639fce366d3b3c960b8aabd/figures/UML%20new.JPG)
