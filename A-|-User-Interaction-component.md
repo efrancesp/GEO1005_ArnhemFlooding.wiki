@@ -20,7 +20,7 @@ Our Plugin-User, Jan, is interested in general information like:
 
 But he also has personal questions, which may differ depending on the Jan's situation, like:
   *  which water height is getting my home into danger
-  *  which personal POIs are still reachable? 
+  *  which POIs, like doctors and the police, are still reachable? 
   *  which is my fastest escape to one of the cardinal directions from my POI?
 
 ### Diagram of the user experience workflow ###
