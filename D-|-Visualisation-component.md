@@ -16,6 +16,8 @@ The SDSS interface is an interactive map that visually presents flooding classif
 
 ### Design characteristics of individual elements ###
 
+https://raw.githubusercontent.com/efrancesp/GEO1005_ArnhemFlooding/754de3dcd5a36d75f9eedd039a3048d9e0a4ceff/figures/flooded%20areas.png
+
 * Elevation: [semi-transparent grayscale color ramp] background coloring, not the focus
 * Flooding / Risk Levels: [dark / light blue] intuitively water colored to determine intensity of flooding
 * Roads: [light gray] subtle, actual color of roads
