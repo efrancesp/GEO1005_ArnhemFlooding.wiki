@@ -46,9 +46,10 @@ The following components of the PlugIn-Output are provided after analysis proced
 
 ### Functions created for data analysis ###
 
-  * _getLocalElevation(self,point)_: after clicking on the map, a point is temporary saved (_def enterLocation(self)_ and _def getPoint(self, mapPoint, mouseButton)_) and this point is used to get the intersecting polygon and its height
-  * def getNetwork(self)
-  * _createWaterLevelDiagram()_: takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
+  * combination of functions, so after clicking on the map, a point is temporary saved and this point is used to get the intersecting polygon and its height
+  * Routing function that is calculating a routing graph from a chosen point or a selected POIs/Escape-Points to another POIs/Escape-Points
+  * a function that takes up-to-date rainfall data for the Netherlands, combines it with the chosen water height and the actual location to design a matplotlib-line-diagram
+
 
 
 ### Other packages and functions used for data analysis (if any) ###
